@@ -13,7 +13,7 @@ def order_total(subtotal: int) -> int:
         raise ValueError("Сумма товаров не может быть отрицательной")
     if subtotal == 0:
         return 0
-    delivery = 0 if subtotal > FREE_DELIVERY_FROM else DELIVERY_FEE
+    delivery = 0 if subtotal >= FREE_DELIVERY_FROM else DELIVERY_FEE
     return subtotal + delivery
 
 
